@@ -1,0 +1,1584 @@
+{
+  "name": "Chile",
+  "slug": "chile",
+  "iso2": "CL",
+  "accent": "#0039A6",
+  "capital": "Santiago",
+  "officialName": "Republic of Chile",
+  "tagline": "Santiago files of José Antonio Kast's cabinet, from the RUN and ClaveÚnica to public security",
+  "population": "~19.6 million (2025 estimate)",
+  "departmentsOnline": 25,
+  "languages": [
+    "Spanish"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "Public security is a ministry of its own, separate from the interior",
+    "FONASA, the SII, the RUN, and ClaveÚnica are the names on the forms",
+    "Regions from Arica to Magallanes, including Ñuble, are the map"
+  ],
+  "priorityServices": [
+    "ministry-of-health",
+    "ministry-of-education",
+    "ministry-of-the-interior",
+    "ministry-of-public-security",
+    "ministry-of-foreign-affairs",
+    "ministry-of-national-defense"
+  ],
+  "nationalFocus": "Kast's Santiago cabinet: the RUN, ClaveÚnica, FONASA, and a separate public-security ministry.",
+  "geo": {
+    "levels": [
+      "Region",
+      "Province",
+      "Commune"
+    ],
+    "regions": [
+      {
+        "name": "Arica y Parinacota",
+        "districts": [
+          {
+            "name": "Arica",
+            "areas": [
+              "Arica",
+              "Putre"
+            ]
+          },
+          {
+            "name": "Putre",
+            "areas": [
+              "Putre",
+              "Arica"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tarapacá",
+        "districts": [
+          {
+            "name": "Iquique",
+            "areas": [
+              "Iquique",
+              "Alto Hospicio"
+            ]
+          },
+          {
+            "name": "Alto Hospicio",
+            "areas": [
+              "Alto Hospicio",
+              "Iquique"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Antofagasta",
+        "districts": [
+          {
+            "name": "Antofagasta",
+            "areas": [
+              "Antofagasta",
+              "Calama"
+            ]
+          },
+          {
+            "name": "Calama",
+            "areas": [
+              "Calama",
+              "Antofagasta"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Atacama",
+        "districts": [
+          {
+            "name": "Copiapó",
+            "areas": [
+              "Copiapó",
+              "Vallenar"
+            ]
+          },
+          {
+            "name": "Vallenar",
+            "areas": [
+              "Vallenar",
+              "Copiapó"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Coquimbo",
+        "districts": [
+          {
+            "name": "La Serena",
+            "areas": [
+              "La Serena",
+              "Coquimbo"
+            ]
+          },
+          {
+            "name": "Coquimbo",
+            "areas": [
+              "Coquimbo",
+              "La Serena"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Valparaíso",
+        "districts": [
+          {
+            "name": "Valparaíso",
+            "areas": [
+              "Valparaíso",
+              "Viña del Mar"
+            ]
+          },
+          {
+            "name": "Viña del Mar",
+            "areas": [
+              "Viña del Mar",
+              "Valparaíso"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Metropolitan",
+        "districts": [
+          {
+            "name": "Santiago",
+            "areas": [
+              "Santiago",
+              "Puente Alto"
+            ]
+          },
+          {
+            "name": "Puente Alto",
+            "areas": [
+              "Puente Alto",
+              "Santiago"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "O'Higgins",
+        "districts": [
+          {
+            "name": "Rancagua",
+            "areas": [
+              "Rancagua",
+              "San Fernando"
+            ]
+          },
+          {
+            "name": "San Fernando",
+            "areas": [
+              "San Fernando",
+              "Rancagua"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Maule",
+        "districts": [
+          {
+            "name": "Talca",
+            "areas": [
+              "Talca",
+              "Curicó"
+            ]
+          },
+          {
+            "name": "Curicó",
+            "areas": [
+              "Curicó",
+              "Talca"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ñuble",
+        "districts": [
+          {
+            "name": "Chillán",
+            "areas": [
+              "Chillán",
+              "Bulnes"
+            ]
+          },
+          {
+            "name": "Bulnes",
+            "areas": [
+              "Bulnes",
+              "Chillán"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Biobío",
+        "districts": [
+          {
+            "name": "Concepción",
+            "areas": [
+              "Concepción",
+              "Los Ángeles"
+            ]
+          },
+          {
+            "name": "Los Ángeles",
+            "areas": [
+              "Los Ángeles",
+              "Concepción"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Araucanía",
+        "districts": [
+          {
+            "name": "Temuco",
+            "areas": [
+              "Temuco",
+              "Villarrica"
+            ]
+          },
+          {
+            "name": "Villarrica",
+            "areas": [
+              "Villarrica",
+              "Temuco"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Los Ríos",
+        "districts": [
+          {
+            "name": "Valdivia",
+            "areas": [
+              "Valdivia",
+              "La Unión"
+            ]
+          },
+          {
+            "name": "La Unión",
+            "areas": [
+              "La Unión",
+              "Valdivia"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Los Lagos",
+        "districts": [
+          {
+            "name": "Puerto Montt",
+            "areas": [
+              "Puerto Montt",
+              "Osorno"
+            ]
+          },
+          {
+            "name": "Osorno",
+            "areas": [
+              "Osorno",
+              "Puerto Montt"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Aysén",
+        "districts": [
+          {
+            "name": "Coyhaique",
+            "areas": [
+              "Coyhaique",
+              "Aysén"
+            ]
+          },
+          {
+            "name": "Aysén",
+            "areas": [
+              "Aysén",
+              "Coyhaique"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Magallanes",
+        "districts": [
+          {
+            "name": "Punta Arenas",
+            "areas": [
+              "Punta Arenas",
+              "Puerto Natales"
+            ]
+          },
+          {
+            "name": "Puerto Natales",
+            "areas": [
+              "Puerto Natales",
+              "Punta Arenas"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The president is head of state and head of government and names the cabinet. There is no prime minister.",
+  "executive": "Verified 2 December 2026: President José Antonio Kast, in office since 11 March 2026 and also head of government. May Chomalí holds health. María Paz Arzola holds education. Martín Arrau has held public security since 19 May 2026. Claudio Alvarado holds the interior.",
+  "repoDescription": "Chile portal for José Antonio Kast's Santiago cabinet: the RUN, ClaveÚnica, FONASA, and the public security ministry. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jos%C3%A9_Antonio_Kast",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "ministry-of-health",
+      "name": "Ministry of Health",
+      "description": "May Chomalí holds health in José Antonio Kast's cabinet. FONASA and the public hospital network are this ministry. The RUN is the number on the file.",
+      "icon": "HeartPulse",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Afiliación FONASA",
+          "description": "Afiliación FONASA is filed with Ministry of Health. May Chomalí holds health in José Antonio Kast's cabinet. FONASA and the public hospital network are this ministry. The RUN is the number on the file."
+        },
+        {
+          "name": "Interconsulta hospitalaria",
+          "description": "Interconsulta hospitalaria is filed with Ministry of Health. May Chomalí holds health in José Antonio Kast's cabinet. FONASA and the public hospital network are this ministry. The RUN is the number on the file."
+        },
+        {
+          "name": "Certificado de vacunación",
+          "description": "Certificado de vacunación is filed with Ministry of Health. May Chomalí holds health in José Antonio Kast's cabinet. FONASA and the public hospital network are this ministry. The RUN is the number on the file."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de identidad and RUN spelling does not match the Afiliación FONASA file, so Ministry of Health sends the applicant back.",
+        "Interconsulta hospitalaria slots in Santiago fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Certificado de vacunación was issued without the stamp Ministry of Health requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de identidad and RUN. Ministry of Health will not open a Afiliación FONASA file from a phone photo alone.",
+        "Keep the stamped receipt for Interconsulta hospitalaria with the cédula de identidad and RUN until Ministry of Health marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Afiliación FONASA",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Afiliación FONASA",
+              "body": "May Chomalí holds health in José Antonio Kast's cabinet. FONASA and the public hospital network are this ministry. The RUN is the number on the file. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de identidad and RUN to the form",
+              "body": "The name and number on the cédula de identidad and RUN must match the Afiliación FONASA form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Afiliación FONASA receipt before you leave Santiago. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ministry-of-education",
+      "name": "Ministry of Education",
+      "description": "María Paz Arzola holds education. Schools, the PAES exam, and teacher appointments start here.",
+      "icon": "GraduationCap",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Matrícula escolar",
+          "description": "Matrícula escolar is filed with Ministry of Education. María Paz Arzola holds education. Schools, the PAES exam, and teacher appointments start here."
+        },
+        {
+          "name": "Certificado PAES",
+          "description": "Certificado PAES is filed with Ministry of Education. María Paz Arzola holds education. Schools, the PAES exam, and teacher appointments start here."
+        },
+        {
+          "name": "Nombramiento docente",
+          "description": "Nombramiento docente is filed with Ministry of Education. María Paz Arzola holds education. Schools, the PAES exam, and teacher appointments start here."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de identidad and RUN spelling does not match the Matrícula escolar file, so Ministry of Education sends the applicant back.",
+        "Certificado PAES slots in Santiago fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Nombramiento docente was issued without the stamp Ministry of Education requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de identidad and RUN. Ministry of Education will not open a Matrícula escolar file from a phone photo alone.",
+        "Keep the stamped receipt for Certificado PAES with the cédula de identidad and RUN until Ministry of Education marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Matrícula escolar",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Matrícula escolar",
+              "body": "María Paz Arzola holds education. Schools, the PAES exam, and teacher appointments start here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de identidad and RUN to the form",
+              "body": "The name and number on the cédula de identidad and RUN must match the Matrícula escolar form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Matrícula escolar receipt before you leave Santiago. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "ministry-of-the-interior",
+      "name": "Ministry of the Interior",
+      "description": "Claudio Alvarado holds the interior. The Registro Civil issues the cédula and the RUN.",
+      "icon": "Shield",
+      "accent": "#7F1D1D",
+      "services": [
+        {
+          "name": "Cédula de identidad",
+          "description": "Cédula de identidad is filed with Ministry of the Interior. Claudio Alvarado holds the interior. The Registro Civil issues the cédula and the RUN."
+        },
+        {
+          "name": "Certificado de nacimiento",
+          "description": "Certificado de nacimiento is filed with Ministry of the Interior. Claudio Alvarado holds the interior. The Registro Civil issues the cédula and the RUN."
+        },
+        {
+          "name": "ClaveÚnica support",
+          "description": "ClaveÚnica support is filed with Ministry of the Interior. Claudio Alvarado holds the interior. The Registro Civil issues the cédula and the RUN."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de identidad and RUN spelling does not match the Cédula de identidad file, so Ministry of the Interior sends the applicant back.",
+        "Certificado de nacimiento slots in Santiago fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for ClaveÚnica support was issued without the stamp Ministry of the Interior requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de identidad and RUN. Ministry of the Interior will not open a Cédula de identidad file from a phone photo alone.",
+        "Keep the stamped receipt for Certificado de nacimiento with the cédula de identidad and RUN until Ministry of the Interior marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cédula de identidad",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Cédula de identidad",
+              "body": "Claudio Alvarado holds the interior. The Registro Civil issues the cédula and the RUN. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de identidad and RUN to the form",
+              "body": "The name and number on the cédula de identidad and RUN must match the Cédula de identidad form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Cédula de identidad receipt before you leave Santiago. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-public-security",
+      "name": "Ministry of Public Security",
+      "description": "Martín Arrau has held public security since 19 May 2026, after Trinidad Steinert. It is a separate ministry from the interior.",
+      "icon": "Shield",
+      "accent": "#B91C1C",
+      "services": [
+        {
+          "name": "Certificado de antecedentes",
+          "description": "Certificado de antecedentes is filed with Ministry of Public Security. Martín Arrau has held public security since 19 May 2026, after Trinidad Steinert. It is a separate ministry from the interior."
+        },
+        {
+          "name": "Denuncia de seguridad",
+          "description": "Denuncia de seguridad is filed with Ministry of Public Security. Martín Arrau has held public security since 19 May 2026, after Trinidad Steinert. It is a separate ministry from the interior."
+        },
+        {
+          "name": "Consulta de causa",
+          "description": "Consulta de causa is filed with Ministry of Public Security. Martín Arrau has held public security since 19 May 2026, after Trinidad Steinert. It is a separate ministry from the interior."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de identidad and RUN spelling does not match the Certificado de antecedentes file, so Ministry of Public Security sends the applicant back.",
+        "Denuncia de seguridad slots in Santiago fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Consulta de causa was issued without the stamp Ministry of Public Security requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de identidad and RUN. Ministry of Public Security will not open a Certificado de antecedentes file from a phone photo alone.",
+        "Keep the stamped receipt for Denuncia de seguridad with the cédula de identidad and RUN until Ministry of Public Security marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Certificado de antecedentes",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Certificado de antecedentes",
+              "body": "Martín Arrau has held public security since 19 May 2026, after Trinidad Steinert. It is a separate ministry from the interior. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de identidad and RUN to the form",
+              "body": "The name and number on the cédula de identidad and RUN must match the Certificado de antecedentes form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Certificado de antecedentes receipt before you leave Santiago. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-foreign-affairs",
+      "name": "Ministry of Foreign Affairs",
+      "description": "Francisco Pérez Mackenna holds foreign affairs. Passports are this orbit. Residents open the file in Santiago and must show the cédula de identidad and RUN.",
+      "icon": "Globe",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "Pasaporte",
+          "description": "Pasaporte is filed with Ministry of Foreign Affairs. Francisco Pérez Mackenna holds foreign affairs. Passports are this orbit. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Registro consular",
+          "description": "Registro consular is filed with Ministry of Foreign Affairs. Francisco Pérez Mackenna holds foreign affairs. Passports are this orbit. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Legalización",
+          "description": "Legalización is filed with Ministry of Foreign Affairs. Francisco Pérez Mackenna holds foreign affairs. Passports are this orbit. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de identidad and RUN spelling does not match the Pasaporte file, so Ministry of Foreign Affairs sends the applicant back.",
+        "Registro consular slots in Santiago fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Legalización was issued without the stamp Ministry of Foreign Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de identidad and RUN. Ministry of Foreign Affairs will not open a Pasaporte file from a phone photo alone.",
+        "Keep the stamped receipt for Registro consular with the cédula de identidad and RUN until Ministry of Foreign Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Pasaporte",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Pasaporte",
+              "body": "Francisco Pérez Mackenna holds foreign affairs. Passports are this orbit. Residents open the file in Santiago and must show the cédula de identidad and RUN. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de identidad and RUN to the form",
+              "body": "The name and number on the cédula de identidad and RUN must match the Pasaporte form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Pasaporte receipt before you leave Santiago. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-national-defense",
+      "name": "Ministry of National Defense",
+      "description": "Fernando Barros holds defence. Residents open the file in Santiago and must show the cédula de identidad and RUN.",
+      "icon": "Shield",
+      "accent": "#44403C",
+      "services": [
+        {
+          "name": "Certificado de servicio",
+          "description": "Certificado de servicio is filed with Ministry of National Defense. Fernando Barros holds defence. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Habilitación de defensa",
+          "description": "Habilitación de defensa is filed with Ministry of National Defense. Fernando Barros holds defence. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Nota de veterano",
+          "description": "Nota de veterano is filed with Ministry of National Defense. Fernando Barros holds defence. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de identidad and RUN spelling does not match the Certificado de servicio file, so Ministry of National Defense sends the applicant back.",
+        "Habilitación de defensa slots in Santiago fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Nota de veterano was issued without the stamp Ministry of National Defense requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de identidad and RUN. Ministry of National Defense will not open a Certificado de servicio file from a phone photo alone.",
+        "Keep the stamped receipt for Habilitación de defensa with the cédula de identidad and RUN until Ministry of National Defense marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Certificado de servicio",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Certificado de servicio",
+              "body": "Fernando Barros holds defence. Residents open the file in Santiago and must show the cédula de identidad and RUN. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de identidad and RUN to the form",
+              "body": "The name and number on the cédula de identidad and RUN must match the Certificado de servicio form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Certificado de servicio receipt before you leave Santiago. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-finance",
+      "name": "Ministry of Finance",
+      "description": "Jorge Quiroz holds finance. The Servicio de Impuestos Internos collects tax. Residents open the file in Santiago and must show the cédula de identidad and RUN.",
+      "icon": "Banknote",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "Declaración SII",
+          "description": "Declaración SII is filed with Ministry of Finance. Jorge Quiroz holds finance. The Servicio de Impuestos Internos collects tax. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "RUT tributario",
+          "description": "RUT tributario is filed with Ministry of Finance. Jorge Quiroz holds finance. The Servicio de Impuestos Internos collects tax. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Aduana",
+          "description": "Aduana is filed with Ministry of Finance. Jorge Quiroz holds finance. The Servicio de Impuestos Internos collects tax. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de identidad and RUN spelling does not match the Declaración SII file, so Ministry of Finance sends the applicant back.",
+        "RUT tributario slots in Santiago fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Aduana was issued without the stamp Ministry of Finance requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de identidad and RUN. Ministry of Finance will not open a Declaración SII file from a phone photo alone.",
+        "Keep the stamped receipt for RUT tributario with the cédula de identidad and RUN until Ministry of Finance marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Declaración SII",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Declaración SII",
+              "body": "Jorge Quiroz holds finance. The Servicio de Impuestos Internos collects tax. Residents open the file in Santiago and must show the cédula de identidad and RUN. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de identidad and RUN to the form",
+              "body": "The name and number on the cédula de identidad and RUN must match the Declaración SII form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Declaración SII receipt before you leave Santiago. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-general-secretariat-of-the-presidency",
+      "name": "Ministry General Secretariat of the Presidency",
+      "description": "José García Ruminot holds the Ministry General Secretariat of the Presidency, the Segpres.",
+      "icon": "Landmark",
+      "accent": "#0F172A",
+      "services": [
+        {
+          "name": "Extracto de decreto",
+          "description": "Extracto de decreto is filed with Ministry General Secretariat of the Presidency. José García Ruminot holds the Ministry General Secretariat of the Presidency, the Segpres."
+        },
+        {
+          "name": "Seguimiento de gabinete",
+          "description": "Seguimiento de gabinete is filed with Ministry General Secretariat of the Presidency. José García Ruminot holds the Ministry General Secretariat of the Presidency, the Segpres."
+        },
+        {
+          "name": "Oficio de la Segpres",
+          "description": "Oficio de la Segpres is filed with Ministry General Secretariat of the Presidency. José García Ruminot holds the Ministry General Secretariat of the Presidency, the Segpres."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de identidad and RUN spelling does not match the Extracto de decreto file, so Ministry General Secretariat of the Presidency sends the applicant back.",
+        "Seguimiento de gabinete slots in Santiago fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Oficio de la Segpres was issued without the stamp Ministry General Secretariat of the Presidency requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de identidad and RUN. Ministry General Secretariat of the Presidency will not open a Extracto de decreto file from a phone photo alone.",
+        "Keep the stamped receipt for Seguimiento de gabinete with the cédula de identidad and RUN until Ministry General Secretariat of the Presidency marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Extracto de decreto",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Extracto de decreto",
+              "body": "José García Ruminot holds the Ministry General Secretariat of the Presidency, the Segpres. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de identidad and RUN to the form",
+              "body": "The name and number on the cédula de identidad and RUN must match the Extracto de decreto form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Extracto de decreto receipt before you leave Santiago. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-general-secretariat-of-government",
+      "name": "Ministry General Secretariat of Government",
+      "description": "Claudio Alvarado has also held the government secretariat, the spokesperson's office, since 19 May 2026.",
+      "icon": "Radio",
+      "accent": "#334155",
+      "services": [
+        {
+          "name": "Comunicado oficial",
+          "description": "Comunicado oficial is filed with Ministry General Secretariat of Government. Claudio Alvarado has also held the government secretariat, the spokesperson's office, since 19 May 2026."
+        },
+        {
+          "name": "Acreditación de prensa",
+          "description": "Acreditación de prensa is filed with Ministry General Secretariat of Government. Claudio Alvarado has also held the government secretariat, the spokesperson's office, since 19 May 2026."
+        },
+        {
+          "name": "Consulta de vocería",
+          "description": "Consulta de vocería is filed with Ministry General Secretariat of Government. Claudio Alvarado has also held the government secretariat, the spokesperson's office, since 19 May 2026."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de identidad and RUN spelling does not match the Comunicado oficial file, so Ministry General Secretariat of Government sends the applicant back.",
+        "Acreditación de prensa slots in Santiago fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Consulta de vocería was issued without the stamp Ministry General Secretariat of Government requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de identidad and RUN. Ministry General Secretariat of Government will not open a Comunicado oficial file from a phone photo alone.",
+        "Keep the stamped receipt for Acreditación de prensa with the cédula de identidad and RUN until Ministry General Secretariat of Government marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Comunicado oficial",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Comunicado oficial",
+              "body": "Claudio Alvarado has also held the government secretariat, the spokesperson's office, since 19 May 2026. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de identidad and RUN to the form",
+              "body": "The name and number on the cédula de identidad and RUN must match the Comunicado oficial form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Comunicado oficial receipt before you leave Santiago. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-economy",
+      "name": "Ministry of Economy",
+      "description": "Daniel Mas holds the economy. He is also named at mining on the cabinet page. Residents open the file in Santiago and must show the cédula de identidad and RUN.",
+      "icon": "Briefcase",
+      "accent": "#9A3412",
+      "services": [
+        {
+          "name": "Inicio de actividades",
+          "description": "Inicio de actividades is filed with Ministry of Economy. Daniel Mas holds the economy. He is also named at mining on the cabinet page. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Patente municipal pointer",
+          "description": "Patente municipal pointer is filed with Ministry of Economy. Daniel Mas holds the economy. He is also named at mining on the cabinet page. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Consulta de inversión",
+          "description": "Consulta de inversión is filed with Ministry of Economy. Daniel Mas holds the economy. He is also named at mining on the cabinet page. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de identidad and RUN spelling does not match the Inicio de actividades file, so Ministry of Economy sends the applicant back.",
+        "Patente municipal pointer slots in Santiago fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Consulta de inversión was issued without the stamp Ministry of Economy requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de identidad and RUN. Ministry of Economy will not open a Inicio de actividades file from a phone photo alone.",
+        "Keep the stamped receipt for Patente municipal pointer with the cédula de identidad and RUN until Ministry of Economy marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Inicio de actividades",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Inicio de actividades",
+              "body": "Daniel Mas holds the economy. He is also named at mining on the cabinet page. Residents open the file in Santiago and must show the cédula de identidad and RUN. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de identidad and RUN to the form",
+              "body": "The name and number on the cédula de identidad and RUN must match the Inicio de actividades form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Inicio de actividades receipt before you leave Santiago. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-social-development",
+      "name": "Ministry of Social Development",
+      "description": "María Jesús Wulf holds social development. The Registro Social de Hogares is this desk.",
+      "icon": "HandHeart",
+      "accent": "#9D174D",
+      "services": [
+        {
+          "name": "Registro Social de Hogares",
+          "description": "Registro Social de Hogares is filed with Ministry of Social Development. María Jesús Wulf holds social development. The Registro Social de Hogares is this desk."
+        },
+        {
+          "name": "Subsidio social",
+          "description": "Subsidio social is filed with Ministry of Social Development. María Jesús Wulf holds social development. The Registro Social de Hogares is this desk."
+        },
+        {
+          "name": "Ficha de hogar",
+          "description": "Ficha de hogar is filed with Ministry of Social Development. María Jesús Wulf holds social development. The Registro Social de Hogares is this desk."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de identidad and RUN spelling does not match the Registro Social de Hogares file, so Ministry of Social Development sends the applicant back.",
+        "Subsidio social slots in Santiago fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Ficha de hogar was issued without the stamp Ministry of Social Development requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de identidad and RUN. Ministry of Social Development will not open a Registro Social de Hogares file from a phone photo alone.",
+        "Keep the stamped receipt for Subsidio social with the cédula de identidad and RUN until Ministry of Social Development marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Registro Social de Hogares",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Registro Social de Hogares",
+              "body": "María Jesús Wulf holds social development. The Registro Social de Hogares is this desk. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de identidad and RUN to the form",
+              "body": "The name and number on the cédula de identidad and RUN must match the Registro Social de Hogares form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Registro Social de Hogares receipt before you leave Santiago. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-justice",
+      "name": "Ministry of Justice",
+      "description": "Fernando Rabat holds justice. Residents open the file in Santiago and must show the cédula de identidad and RUN.",
+      "icon": "Scale",
+      "accent": "#334155",
+      "services": [
+        {
+          "name": "Certificado de antecedentes judiciales",
+          "description": "Certificado de antecedentes judiciales is filed with Ministry of Justice. Fernando Rabat holds justice. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Copia de sentencia",
+          "description": "Copia de sentencia is filed with Ministry of Justice. Fernando Rabat holds justice. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Extracto notarial",
+          "description": "Extracto notarial is filed with Ministry of Justice. Fernando Rabat holds justice. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de identidad and RUN spelling does not match the Certificado de antecedentes judiciales file, so Ministry of Justice sends the applicant back.",
+        "Copia de sentencia slots in Santiago fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Extracto notarial was issued without the stamp Ministry of Justice requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de identidad and RUN. Ministry of Justice will not open a Certificado de antecedentes judiciales file from a phone photo alone.",
+        "Keep the stamped receipt for Copia de sentencia with the cédula de identidad and RUN until Ministry of Justice marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Certificado de antecedentes judiciales",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Certificado de antecedentes judiciales",
+              "body": "Fernando Rabat holds justice. Residents open the file in Santiago and must show the cédula de identidad and RUN. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de identidad and RUN to the form",
+              "body": "The name and number on the cédula de identidad and RUN must match the Certificado de antecedentes judiciales form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Certificado de antecedentes judiciales receipt before you leave Santiago. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-labor",
+      "name": "Ministry of Labor",
+      "description": "Tomás Rau holds labour. Residents open the file in Santiago and must show the cédula de identidad and RUN.",
+      "icon": "Users",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Contrato de trabajo",
+          "description": "Contrato de trabajo is filed with Ministry of Labor. Tomás Rau holds labour. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Reclamo laboral",
+          "description": "Reclamo laboral is filed with Ministry of Labor. Tomás Rau holds labour. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Seguro de cesantía",
+          "description": "Seguro de cesantía is filed with Ministry of Labor. Tomás Rau holds labour. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de identidad and RUN spelling does not match the Contrato de trabajo file, so Ministry of Labor sends the applicant back.",
+        "Reclamo laboral slots in Santiago fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Seguro de cesantía was issued without the stamp Ministry of Labor requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de identidad and RUN. Ministry of Labor will not open a Contrato de trabajo file from a phone photo alone.",
+        "Keep the stamped receipt for Reclamo laboral with the cédula de identidad and RUN until Ministry of Labor marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Contrato de trabajo",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Contrato de trabajo",
+              "body": "Tomás Rau holds labour. Residents open the file in Santiago and must show the cédula de identidad and RUN. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de identidad and RUN to the form",
+              "body": "The name and number on the cédula de identidad and RUN must match the Contrato de trabajo form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Contrato de trabajo receipt before you leave Santiago. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-public-works",
+      "name": "Ministry of Public Works",
+      "description": "Louis de Grange has held public works since 19 May 2026. Residents open the file in Santiago and must show the cédula de identidad and RUN.",
+      "icon": "Building2",
+      "accent": "#92400E",
+      "services": [
+        {
+          "name": "Permiso de obra",
+          "description": "Permiso de obra is filed with Ministry of Public Works. Louis de Grange has held public works since 19 May 2026. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Reporte de camino",
+          "description": "Reporte de camino is filed with Ministry of Public Works. Louis de Grange has held public works since 19 May 2026. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Licitación de obras",
+          "description": "Licitación de obras is filed with Ministry of Public Works. Louis de Grange has held public works since 19 May 2026. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de identidad and RUN spelling does not match the Permiso de obra file, so Ministry of Public Works sends the applicant back.",
+        "Reporte de camino slots in Santiago fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Licitación de obras was issued without the stamp Ministry of Public Works requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de identidad and RUN. Ministry of Public Works will not open a Permiso de obra file from a phone photo alone.",
+        "Keep the stamped receipt for Reporte de camino with the cédula de identidad and RUN until Ministry of Public Works marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Permiso de obra",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Permiso de obra",
+              "body": "Louis de Grange has held public works since 19 May 2026. Residents open the file in Santiago and must show the cédula de identidad and RUN. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de identidad and RUN to the form",
+              "body": "The name and number on the cédula de identidad and RUN must match the Permiso de obra form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Permiso de obra receipt before you leave Santiago. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-transport",
+      "name": "Ministry of Transport",
+      "description": "Louis de Grange also holds transport in the Kast cabinet. Residents open the file in Santiago and must show the cédula de identidad and RUN.",
+      "icon": "Bus",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Licencia de conducir",
+          "description": "Licencia de conducir is filed with Ministry of Transport. Louis de Grange also holds transport in the Kast cabinet. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Permiso de circulación pointer",
+          "description": "Permiso de circulación pointer is filed with Ministry of Transport. Louis de Grange also holds transport in the Kast cabinet. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Reclamo de transporte",
+          "description": "Reclamo de transporte is filed with Ministry of Transport. Louis de Grange also holds transport in the Kast cabinet. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de identidad and RUN spelling does not match the Licencia de conducir file, so Ministry of Transport sends the applicant back.",
+        "Permiso de circulación pointer slots in Santiago fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Reclamo de transporte was issued without the stamp Ministry of Transport requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de identidad and RUN. Ministry of Transport will not open a Licencia de conducir file from a phone photo alone.",
+        "Keep the stamped receipt for Permiso de circulación pointer with the cédula de identidad and RUN until Ministry of Transport marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Licencia de conducir",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Licencia de conducir",
+              "body": "Louis de Grange also holds transport in the Kast cabinet. Residents open the file in Santiago and must show the cédula de identidad and RUN. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de identidad and RUN to the form",
+              "body": "The name and number on the cédula de identidad and RUN must match the Licencia de conducir form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Licencia de conducir receipt before you leave Santiago. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-housing",
+      "name": "Ministry of Housing",
+      "description": "Iván Poduje holds housing. Residents open the file in Santiago and must show the cédula de identidad and RUN.",
+      "icon": "Home",
+      "accent": "#9F1239",
+      "services": [
+        {
+          "name": "Postulación habitacional",
+          "description": "Postulación habitacional is filed with Ministry of Housing. Iván Poduje holds housing. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Subsidio de arriendo",
+          "description": "Subsidio de arriendo is filed with Ministry of Housing. Iván Poduje holds housing. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Consulta de proyecto",
+          "description": "Consulta de proyecto is filed with Ministry of Housing. Iván Poduje holds housing. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de identidad and RUN spelling does not match the Postulación habitacional file, so Ministry of Housing sends the applicant back.",
+        "Subsidio de arriendo slots in Santiago fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Consulta de proyecto was issued without the stamp Ministry of Housing requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de identidad and RUN. Ministry of Housing will not open a Postulación habitacional file from a phone photo alone.",
+        "Keep the stamped receipt for Subsidio de arriendo with the cédula de identidad and RUN until Ministry of Housing marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Postulación habitacional",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Postulación habitacional",
+              "body": "Iván Poduje holds housing. Residents open the file in Santiago and must show the cédula de identidad and RUN. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de identidad and RUN to the form",
+              "body": "The name and number on the cédula de identidad and RUN must match the Postulación habitacional form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Postulación habitacional receipt before you leave Santiago. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-national-assets",
+      "name": "Ministry of National Assets",
+      "description": "Catalina Parot holds national assets. Residents open the file in Santiago and must show the cédula de identidad and RUN.",
+      "icon": "Landmark",
+      "accent": "#44403C",
+      "services": [
+        {
+          "name": "Concesión fiscal",
+          "description": "Concesión fiscal is filed with Ministry of National Assets. Catalina Parot holds national assets. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Consulta de bien nacional",
+          "description": "Consulta de bien nacional is filed with Ministry of National Assets. Catalina Parot holds national assets. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Regularización de terreno",
+          "description": "Regularización de terreno is filed with Ministry of National Assets. Catalina Parot holds national assets. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de identidad and RUN spelling does not match the Concesión fiscal file, so Ministry of National Assets sends the applicant back.",
+        "Consulta de bien nacional slots in Santiago fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Regularización de terreno was issued without the stamp Ministry of National Assets requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de identidad and RUN. Ministry of National Assets will not open a Concesión fiscal file from a phone photo alone.",
+        "Keep the stamped receipt for Consulta de bien nacional with the cédula de identidad and RUN until Ministry of National Assets marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Concesión fiscal",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Concesión fiscal",
+              "body": "Catalina Parot holds national assets. Residents open the file in Santiago and must show the cédula de identidad and RUN. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de identidad and RUN to the form",
+              "body": "The name and number on the cédula de identidad and RUN must match the Concesión fiscal form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Concesión fiscal receipt before you leave Santiago. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-agriculture",
+      "name": "Ministry of Agriculture",
+      "description": "Jaime Campos holds agriculture. Residents open the file in Santiago and must show the cédula de identidad and RUN.",
+      "icon": "Wheat",
+      "accent": "#3F6212",
+      "services": [
+        {
+          "name": "Inscripción de productor",
+          "description": "Inscripción de productor is filed with Ministry of Agriculture. Jaime Campos holds agriculture. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Certificado del SAG",
+          "description": "Certificado del SAG is filed with Ministry of Agriculture. Jaime Campos holds agriculture. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Subsidio agrícola",
+          "description": "Subsidio agrícola is filed with Ministry of Agriculture. Jaime Campos holds agriculture. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de identidad and RUN spelling does not match the Inscripción de productor file, so Ministry of Agriculture sends the applicant back.",
+        "Certificado del SAG slots in Santiago fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Subsidio agrícola was issued without the stamp Ministry of Agriculture requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de identidad and RUN. Ministry of Agriculture will not open a Inscripción de productor file from a phone photo alone.",
+        "Keep the stamped receipt for Certificado del SAG with the cédula de identidad and RUN until Ministry of Agriculture marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Inscripción de productor",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Inscripción de productor",
+              "body": "Jaime Campos holds agriculture. Residents open the file in Santiago and must show the cédula de identidad and RUN. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de identidad and RUN to the form",
+              "body": "The name and number on the cédula de identidad and RUN must match the Inscripción de productor form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Inscripción de productor receipt before you leave Santiago. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-mining",
+      "name": "Ministry of Mining",
+      "description": "Daniel Mas is also named at mining. Copper and concession files sit here. Residents open the file in Santiago and must show the cédula de identidad and RUN.",
+      "icon": "Mountain",
+      "accent": "#57534E",
+      "services": [
+        {
+          "name": "Concesión minera",
+          "description": "Concesión minera is filed with Ministry of Mining. Daniel Mas is also named at mining. Copper and concession files sit here. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Consulta de royalty",
+          "description": "Consulta de royalty is filed with Ministry of Mining. Daniel Mas is also named at mining. Copper and concession files sit here. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Certificado de exportación",
+          "description": "Certificado de exportación is filed with Ministry of Mining. Daniel Mas is also named at mining. Copper and concession files sit here. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de identidad and RUN spelling does not match the Concesión minera file, so Ministry of Mining sends the applicant back.",
+        "Consulta de royalty slots in Santiago fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Certificado de exportación was issued without the stamp Ministry of Mining requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de identidad and RUN. Ministry of Mining will not open a Concesión minera file from a phone photo alone.",
+        "Keep the stamped receipt for Consulta de royalty with the cédula de identidad and RUN until Ministry of Mining marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Concesión minera",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Concesión minera",
+              "body": "Daniel Mas is also named at mining. Copper and concession files sit here. Residents open the file in Santiago and must show the cédula de identidad and RUN. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de identidad and RUN to the form",
+              "body": "The name and number on the cédula de identidad and RUN must match the Concesión minera form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Concesión minera receipt before you leave Santiago. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-energy",
+      "name": "Ministry of Energy",
+      "description": "Ximena Rincón holds energy. Residents open the file in Santiago and must show the cédula de identidad and RUN.",
+      "icon": "Zap",
+      "accent": "#A16207",
+      "services": [
+        {
+          "name": "Cuenta eléctrica",
+          "description": "Cuenta eléctrica is filed with Ministry of Energy. Ximena Rincón holds energy. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Conexión de gas",
+          "description": "Conexión de gas is filed with Ministry of Energy. Ximena Rincón holds energy. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Permiso energético",
+          "description": "Permiso energético is filed with Ministry of Energy. Ximena Rincón holds energy. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de identidad and RUN spelling does not match the Cuenta eléctrica file, so Ministry of Energy sends the applicant back.",
+        "Conexión de gas slots in Santiago fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Permiso energético was issued without the stamp Ministry of Energy requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de identidad and RUN. Ministry of Energy will not open a Cuenta eléctrica file from a phone photo alone.",
+        "Keep the stamped receipt for Conexión de gas with the cédula de identidad and RUN until Ministry of Energy marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cuenta eléctrica",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Cuenta eléctrica",
+              "body": "Ximena Rincón holds energy. Residents open the file in Santiago and must show the cédula de identidad and RUN. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de identidad and RUN to the form",
+              "body": "The name and number on the cédula de identidad and RUN must match the Cuenta eléctrica form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Cuenta eléctrica receipt before you leave Santiago. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-women-and-gender-equity",
+      "name": "Ministry of Women and Gender Equity",
+      "description": "Judith Marín holds the national women's service, SERNAMEG. Residents open the file in Santiago and must show the cédula de identidad and RUN.",
+      "icon": "Users",
+      "accent": "#9D174D",
+      "services": [
+        {
+          "name": "Derivación SERNAMEG",
+          "description": "Derivación SERNAMEG is filed with Ministry of Women and Gender Equity. Judith Marín holds the national women's service, SERNAMEG. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Medida de protección",
+          "description": "Medida de protección is filed with Ministry of Women and Gender Equity. Judith Marín holds the national women's service, SERNAMEG. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Programa de mujeres",
+          "description": "Programa de mujeres is filed with Ministry of Women and Gender Equity. Judith Marín holds the national women's service, SERNAMEG. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de identidad and RUN spelling does not match the Derivación SERNAMEG file, so Ministry of Women and Gender Equity sends the applicant back.",
+        "Medida de protección slots in Santiago fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Programa de mujeres was issued without the stamp Ministry of Women and Gender Equity requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de identidad and RUN. Ministry of Women and Gender Equity will not open a Derivación SERNAMEG file from a phone photo alone.",
+        "Keep the stamped receipt for Medida de protección with the cédula de identidad and RUN until Ministry of Women and Gender Equity marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Derivación SERNAMEG",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Derivación SERNAMEG",
+              "body": "Judith Marín holds the national women's service, SERNAMEG. Residents open the file in Santiago and must show the cédula de identidad and RUN. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de identidad and RUN to the form",
+              "body": "The name and number on the cédula de identidad and RUN must match the Derivación SERNAMEG form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Derivación SERNAMEG receipt before you leave Santiago. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-cultures",
+      "name": "Ministry of Cultures",
+      "description": "Francisco Undurraga holds cultures. Residents open the file in Santiago and must show the cédula de identidad and RUN.",
+      "icon": "Landmark",
+      "accent": "#7C2D12",
+      "services": [
+        {
+          "name": "Permiso patrimonial",
+          "description": "Permiso patrimonial is filed with Ministry of Cultures. Francisco Undurraga holds cultures. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Fondo de cultura",
+          "description": "Fondo de cultura is filed with Ministry of Cultures. Francisco Undurraga holds cultures. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Licencia de evento",
+          "description": "Licencia de evento is filed with Ministry of Cultures. Francisco Undurraga holds cultures. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de identidad and RUN spelling does not match the Permiso patrimonial file, so Ministry of Cultures sends the applicant back.",
+        "Fondo de cultura slots in Santiago fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Licencia de evento was issued without the stamp Ministry of Cultures requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de identidad and RUN. Ministry of Cultures will not open a Permiso patrimonial file from a phone photo alone.",
+        "Keep the stamped receipt for Fondo de cultura with the cédula de identidad and RUN until Ministry of Cultures marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Permiso patrimonial",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Permiso patrimonial",
+              "body": "Francisco Undurraga holds cultures. Residents open the file in Santiago and must show the cédula de identidad and RUN. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de identidad and RUN to the form",
+              "body": "The name and number on the cédula de identidad and RUN must match the Permiso patrimonial form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Permiso patrimonial receipt before you leave Santiago. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-the-environment",
+      "name": "Ministry of the Environment",
+      "description": "Francisca Toledo holds the environment. Residents open the file in Santiago and must show the cédula de identidad and RUN.",
+      "icon": "Leaf",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Resolución ambiental",
+          "description": "Resolución ambiental is filed with Ministry of the Environment. Francisca Toledo holds the environment. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Denuncia de contaminación",
+          "description": "Denuncia de contaminación is filed with Ministry of the Environment. Francisca Toledo holds the environment. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Permiso de impacto",
+          "description": "Permiso de impacto is filed with Ministry of the Environment. Francisca Toledo holds the environment. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de identidad and RUN spelling does not match the Resolución ambiental file, so Ministry of the Environment sends the applicant back.",
+        "Denuncia de contaminación slots in Santiago fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Permiso de impacto was issued without the stamp Ministry of the Environment requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de identidad and RUN. Ministry of the Environment will not open a Resolución ambiental file from a phone photo alone.",
+        "Keep the stamped receipt for Denuncia de contaminación with the cédula de identidad and RUN until Ministry of the Environment marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Resolución ambiental",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Resolución ambiental",
+              "body": "Francisca Toledo holds the environment. Residents open the file in Santiago and must show the cédula de identidad and RUN. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de identidad and RUN to the form",
+              "body": "The name and number on the cédula de identidad and RUN must match the Resolución ambiental form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Resolución ambiental receipt before you leave Santiago. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-science",
+      "name": "Ministry of Science",
+      "description": "Ximena Lincolao holds science. Residents open the file in Santiago and must show the cédula de identidad and RUN.",
+      "icon": "Radio",
+      "accent": "#6D28D9",
+      "services": [
+        {
+          "name": "Postulación ANID",
+          "description": "Postulación ANID is filed with Ministry of Science. Ximena Lincolao holds science. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Dossier de investigación",
+          "description": "Dossier de investigación is filed with Ministry of Science. Ximena Lincolao holds science. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Consulta de beca",
+          "description": "Consulta de beca is filed with Ministry of Science. Ximena Lincolao holds science. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de identidad and RUN spelling does not match the Postulación ANID file, so Ministry of Science sends the applicant back.",
+        "Dossier de investigación slots in Santiago fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Consulta de beca was issued without the stamp Ministry of Science requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de identidad and RUN. Ministry of Science will not open a Postulación ANID file from a phone photo alone.",
+        "Keep the stamped receipt for Dossier de investigación with the cédula de identidad and RUN until Ministry of Science marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Postulación ANID",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Postulación ANID",
+              "body": "Ximena Lincolao holds science. Residents open the file in Santiago and must show the cédula de identidad and RUN. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de identidad and RUN to the form",
+              "body": "The name and number on the cédula de identidad and RUN must match the Postulación ANID form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Postulación ANID receipt before you leave Santiago. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-sports",
+      "name": "Ministry of Sports",
+      "description": "Francisco Riveros has held sports since 14 August 2026, after Natalia Duco. Residents open the file in Santiago and must show the cédula de identidad and RUN.",
+      "icon": "Users",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Reconocimiento de federación",
+          "description": "Reconocimiento de federación is filed with Ministry of Sports. Francisco Riveros has held sports since 14 August 2026, after Natalia Duco. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Beca deportiva",
+          "description": "Beca deportiva is filed with Ministry of Sports. Francisco Riveros has held sports since 14 August 2026, after Natalia Duco. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        },
+        {
+          "name": "Permiso de evento",
+          "description": "Permiso de evento is filed with Ministry of Sports. Francisco Riveros has held sports since 14 August 2026, after Natalia Duco. Residents open the file in Santiago and must show the cédula de identidad and RUN."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de identidad and RUN spelling does not match the Reconocimiento de federación file, so Ministry of Sports sends the applicant back.",
+        "Beca deportiva slots in Santiago fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Permiso de evento was issued without the stamp Ministry of Sports requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de identidad and RUN. Ministry of Sports will not open a Reconocimiento de federación file from a phone photo alone.",
+        "Keep the stamped receipt for Beca deportiva with the cédula de identidad and RUN until Ministry of Sports marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Reconocimiento de federación",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Reconocimiento de federación",
+              "body": "Francisco Riveros has held sports since 14 August 2026, after Natalia Duco. Residents open the file in Santiago and must show the cédula de identidad and RUN. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de identidad and RUN to the form",
+              "body": "The name and number on the cédula de identidad and RUN must match the Reconocimiento de federación form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Reconocimiento de federación receipt before you leave Santiago. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
